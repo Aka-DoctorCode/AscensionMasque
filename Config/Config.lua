@@ -197,8 +197,9 @@ addonTable.buildMasquePanel = function(db)
     end
 
     -- Injects a redirect button inside the default Blizzard Interface Options
-    if lib.Integration and lib.Integration.registerBlizzardPanel then
-        lib.Integration:registerBlizzardPanel(
+    local suitUI = LibStub and LibStub:GetLibrary("AscensionSuit-UI", true)
+    if suitUI and suitUI.Integration and suitUI.Integration.registerBlizzardPanel then
+        suitUI.Integration:registerBlizzardPanel(
             addonName,
             "Ascension Masque",
             function() frame:SetShown(not frame:IsShown()) end

@@ -1,12 +1,12 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: Ascension Masque
 ## Notes: Custom Zoomed skin with clean hotkeys and personalization options.
 ## Author: AkaDoctorCode
 ## Category: Skins
 ## Version: @project-version@
-## RequiredDeps: Masque, AscensionSuit
+## RequiredDeps: Masque, AscensionFactory
 ## SavedVariables: AscensionMasqueDB
-## IconTexture: Interface\AddOns\AscensionSuit\Media\AkaDoctorCode.png
+## IconTexture: Interface\AddOns\AscensionSuit\Media\AkaDoctorCode.jpeg
 ## X-Curse-Project-ID: 1419808
 ## X-Wago-ID:56ndDmG9
 
